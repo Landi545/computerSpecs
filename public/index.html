@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CompSpec – informacje o komputerze</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>CompSpec</h1>
+            <p>Monitor komputera</p>
+        </header>
+
+        <main>
+            <section class="cpu-card">
+                <h2>CPU Temperature</h2>
+
+                <p class="temperature">
+                    <span id="cpu-temperature">--</span>
+                    <span>°C</span>
+                </p>
+
+                <p class="status" id="cpu-status">Oczekiwanie na dane...</p>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
